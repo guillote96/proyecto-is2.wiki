@@ -18,6 +18,10 @@ Se realizo la función Cargar residencia. Se estuvo investigando como implementa
 
 Se realizo la función pujar subasta. También se realizo cambios en las vistas (homev2). 
 
-# 19/05/2019
+# 28/05/2019
 
-Se realizo la función Eliminar residencia y se finalizo el Ver subasta -detalle-.
+Se corrigió errores de la demo 1. Se realizo planificación de Sprint 2 para próxima demo.
+
+# 01/06/2019
+
+Se Termino de realizar sincronizador para el administrador.
