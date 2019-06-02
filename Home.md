@@ -6,6 +6,6 @@ Lenguaje:
 
 Miembros
 
-Guillermo Juárez (Scrum Master) juarez.unlp96@gmail.com
+Guillermo Juárez  juarez.unlp96@gmail.com
 
-Mauricio Belforte belymau@hotmail.com
+Mauricio Belforte (Scrum Master) belymau@hotmail.com
