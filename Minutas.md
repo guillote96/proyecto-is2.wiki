@@ -25,3 +25,6 @@ Se corrigió errores de la demo 1. Se realizo planificación de Sprint 2 para pr
 # 01/06/2019
 
 Se Termino de realizar sincronizador para el administrador.
+
+# 05/06/2019
+Se finalizaron las funciones Registrar Usuario, Listar Directas, Comprar Semana, Adjudicar Subastas, Hablitar Hotsale, Listar Posibles Hotsales.
