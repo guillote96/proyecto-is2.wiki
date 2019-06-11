@@ -29,11 +29,11 @@ Se Termino de realizar sincronizador para el administrador.
 # 05/06/2019
 Se finalizaron algunas de las funciones para la presentación de la segunda Demo.
 
-(ME){Registrar Usuario}.
+(ME)  {Registrar Usuario}.
 
-(GJ){Listar Directas, Comprar Semana, Adjudicar Subastas, Hablitar Hotsale, Listar Posibles Hotsales}.
+(GJ)  {Listar Directas, Comprar Semana, Adjudicar Subastas, Hablitar Hotsale, Listar Posibles Hotsales}.
 
 # 10/06/2019
 Se finalizaron algunas de las funciones para la presentación de la segunda Demo 
 
-(ME){Ver Perfil(Estándar o Premium),Editar Usuario}.
+(ME)  {Ver Perfil(Estándar o Premium),Editar Usuario}.
