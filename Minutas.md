@@ -32,5 +32,5 @@ Se finalizaron algunas de las funciones para la presentación de la segunda Demo
 (GJ){Listar Directas, Comprar Semana, Adjudicar Subastas, Hablitar Hotsale, Listar Posibles Hotsales}.
 
 # 10/06/2019
-Se finalizaron algunas de las funciones para la presentación de la segunda Demo.
+Se finalizaron algunas de las funciones para la presentación de la segunda Demo.***
 (ME){Ver Perfil(Estándar o Premium),Editar Usuario}.
