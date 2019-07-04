@@ -43,3 +43,22 @@ Se finalizaron algunas de las funciones para la presentación de la segunda Demo
 
 (ME)  { Solicitar ser Premium o Estándar , Cambiar rol Premium a Estándar (Premium) , Cambiar rol de Usuario Estándar (admin) }.
 
+# 25/06/2019
+Se realizo planificacion del 3 sprint. Se realizo introspectiva sobre los puntos positivos y negativos que tuvimos en la segunda demo y a lo largo de los scrum.
+
+# 26/06/2019
+Se hizo cambios en la adjudicacion de subasta y listados de las diferentes tipos de semanas. Tambien se estuvo estudiando librerias para poder hacer un servidor de correos para contactar a los clientes del sistema.
+
+# 01/07/2019
+Se empezo hacer listado de busqueda por semana del lado del administrador.
+
+# 02/07/2019
+Se hizo reunión con el cliente en el cual se resolvieron dudas sobre ciertos requerimientos del sistema.
+
+# 03/07/2019
+Se modificaron HU acorde a lo hablado con el cliente. Se realizaron funcionalidades como desactivar cuenta, solicitud de cambio de contraseña por email, sincronizadores de semanas directas, subastas y hotsales.
+
+# 04/07/2019
+Se realizo crear directas en el panel del sistema. Tambien se modificaron los template para que el feedback con el sistema sea mejor para los que interactuen con el mismo.
+
+
