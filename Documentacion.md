@@ -17,4 +17,4 @@
 # Entregas 3
 [DTE](https://drive.google.com/open?id=16RdEoYltF_glsf-btBcORfMLWguIfdsA)
 
-[DTE NUEVO](https://drive.google.com/open?id=1ZeE6IT8wLMQmERtAZrcehuF4FtfDw--Q)
+[DTE NUEVO](https://drive.google.com/open?id=1I79tmPmsHETVT8ZsHpEMy7zz2kps6Qjm)
