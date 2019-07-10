@@ -15,5 +15,5 @@
 [DER](https://drive.google.com/open?id=1ehfk_d7G7gXEYcWt1YbkWeUUHSbLT2ZE)
 
 # Entregas 3
-[DTE](https://drive.google.com/open?id=16RdEoYltF_glsf-btBcORfMLWguIfdsA) 
-[DTE NUEVO] (https://drive.google.com/open?id=14Fw6_alUZF6JlhJtH8k6WBuR8Cuyrwze)
+[DTE](https://drive.google.com/open?id=16RdEoYltF_glsf-btBcORfMLWguIfdsA)
+[DTE NUEVO](https://drive.google.com/open?id=14Fw6_alUZF6JlhJtH8k6WBuR8Cuyrwze)
